@@ -1,4 +1,5 @@
 Voting Location Information = Polling location name, address, hours.
+
 Directions widget = UI widget giving the user an opportunity to start with either their current location or an address that they enter in, and get directions to a location. The widget encompasses the UI elements of the current location button, the address text field, and the "Get directions" button, not the resulting directions themselves or the map changes. When in Early Voting desktop, buttons are only enabled if a location has been selected
 
 ----
